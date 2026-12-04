@@ -6,26 +6,20 @@ luac.out
 *.zip
 *.tar.gz
 
-# Object files
+# Object files and libraries
 *.o
 *.os
 *.ko
 *.obj
 *.elf
-
-# Precompiled Headers
 *.gch
 *.pch
-
-# Libraries
 *.lib
 *.a
 *.la
 *.lo
 *.def
 *.exp
-
-# Shared objects (inc. Windows DLLs)
 *.dll
 *.so
 *.so.*
@@ -39,27 +33,29 @@ luac.out
 *.x86_64
 *.hex
 
-# Arquivos temporários do Vim / Neovim
+# Vim/Neovim temporary and session files
 *.swp
 *.swo
 *.swn
 *~
 *.bak
-
-# Sessões e arquivos de estado
+.netrwhist
 Session.vim
 Session.vim.*
 shada/
 *.shada
 
 # Logs
+nvim.log
 *.log
 
-# Arquivos do sistema operacional
+# Generated tags and local cache/temp files
+tags
+doc/tags
+.tmp/
+.cache/
+
+# OS files
 .DS_Store
 Thumbs.db
 .directory
-
-# Arquivos temporários
-.tmp/
-.cache/

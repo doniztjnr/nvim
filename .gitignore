@@ -38,3 +38,28 @@ luac.out
 *.i*86
 *.x86_64
 *.hex
+
+# Arquivos temporários do Vim / Neovim
+*.swp
+*.swo
+*.swn
+*~
+*.bak
+
+# Sessões e arquivos de estado
+Session.vim
+Session.vim.*
+shada/
+*.shada
+
+# Logs
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+.directory
+
+# Arquivos temporários
+.tmp/
+.cache/
